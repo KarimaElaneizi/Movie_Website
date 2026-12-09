@@ -1,0 +1,92 @@
+.actor_page_section{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px 20px 48px;
+}
+.actor_top_bar{
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+.actor_summary_card{
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    padding: 24px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+.home_page.light_mode .actor_summary_card{
+    background: #ffffff;
+    border-color: rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.actor_photo_wrapper{
+    flex-shrink: 0;
+}
+.actor_profile_img{
+    width: 220px;
+    height: 310px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+.actor_summary_info{
+    flex: 1;
+    min-width: 0;
+}
+.actor_title{
+margin: 0 0 12px;
+font-size: 1.8rem;
+font-weight: 700;
+}
+.home_page.light_mode .actor_title,
+body.light_mode_body .actor_title {
+  color: #0f172a !important;
+}
+.actor_meta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+.actor_bio_note{
+    margin: 0 0 10px;
+    font-size: 0.85rem;
+    opacity: 0.75;
+    font-style: italic;
+}
+.actor_biography{
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.75;
+    opacity: 0.92;
+}
+.actor_works_wrapper{
+    margin-top: 36px;
+}
+.actor_works_heading{
+    margin: 0 0 20px;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+@media (max-width: 768px) {
+    .actor_summary_card{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 18px;
+        gap: 18px;
+    }
+    .actor_profile_img{
+        width: 180px;
+        height: 255px;
+    }
+    .actor_meta{
+        justify-content: center;
+    }
+}

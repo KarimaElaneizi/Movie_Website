@@ -1,0 +1,233 @@
+.hero_banner {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  background-color: #0f131a;
+  color: #ffffff;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero_backdrop {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 20%;
+  animation: heroFadeZoom 0.85s ease forwards;
+}
+
+@keyframes heroFadeZoom {
+  from {
+    opacity: 0.45;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero_overlay {
+position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #0f131a 0%,
+    #0f131a 34%,
+    rgba(15, 19, 26, 0.78) 56%,
+    rgba(15, 19, 26, 0.25) 100%
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 36px 68px 48px;
+  box-sizing: border-box;
+}
+.hero_banner[dir='rtl'] .hero_overlay {
+  background: linear-gradient(
+    270deg,
+    #0f131a 0%,
+    #0f131a 34%,
+    rgba(15, 19, 26, 0.78) 56%,
+    rgba(15, 19, 26, 0.25) 100%
+  );
+}
+.home_page[dir='rtl'] .hero_overlay {
+  background:
+    linear-gradient(
+      to top,
+      #0f131a 10%,
+      rgba(15, 19, 26, 0.68) 55%,
+      rgba(15, 19, 26, 0.25) 100%
+    ),
+    linear-gradient(
+      to left,
+      rgba(15, 19, 26, 0.85) 0%,
+      rgba(15, 19, 26, 0.15) 70%
+    );
+}
+
+.hero_content {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+}
+
+.hero_badge {
+  display: inline-block;
+  padding: 4px 12px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  background-color: rgba(229, 9, 20, 0.9);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hero_title {
+  margin: 0 0 10px 0;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.hero_meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  flex-wrap: wrap;
+  margin: 6px 0 14px;
+
+}
+
+.hero_rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+
+  background: rgba(251, 191, 36, 0.16);
+  color: #fbbf24;
+  padding: 3px 10px;
+  border-radius: 6px;
+}
+
+.hero_year {
+  color: #e5e7eb;
+}
+
+.hero_overview {
+  margin: 0 0 20px 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #d1d5db;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hero_button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  background-color: #e50914;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.hero_button:hover {
+  background-color: #f6121d;
+  transform: translateY(-2px);
+}
+
+.hero_nav_btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background-color: rgba(20, 24, 31, 0.65);
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero_nav_btn:hover {
+  background-color: #e50914;
+  border-color: #e50914;
+}
+
+.hero_prev {
+  inset-inline-start: 16px;
+}
+
+.hero_next {
+  inset-inline-end: 16px;
+}
+
+.hero_dots {
+  position: absolute;
+  bottom: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 3;
+  display: flex;
+  gap: 8px;
+}
+
+.hero_dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border-radius: 999px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.hero_dot.active {
+  width: 24px;
+  background-color: #e50914;
+}
+
+@media (max-width: 768px) {
+  .hero_banner {
+    height: 360px;
+  }
+
+  .hero_overlay {
+    padding: 24px 20px 42px;
+  }
+
+  .hero_title {
+    font-size: 24px;
+  }
+
+  .hero_overview {
+    font-size: 14px;
+    -webkit-line-clamp: 2;
+  }
+
+  .hero_nav_btn {
+    width: 34px;
+    height: 34px;
+    font-size: 18px;
+  }
+}
